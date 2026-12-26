@@ -6,10 +6,10 @@
       name="viewport"
       content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
     />
-    <title>Wild Roll Adventure · Summit Run</title>
+    <title>Wild Roll Adventure · Summit Run V0.2</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-Bus_peqx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-iKgClu9N.css">
+    <script type="module" crossorigin src="./assets/index-DnWb1Ic4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CLFRQlRc.css">
   </head>
   <body data-mode="ready">
     <main id="app">
@@ -28,7 +28,8 @@
         </div>
         <div id="progress">
           <div id="bar"></div>
-          <b id="dot"></b><i></i>
+          <em id="r0"></em><em id="r1"></em><em id="r2"></em><b id="dot"></b
+          ><i></i>
         </div>
         <div id="tools">
           <button id="restart" aria-label="Restart race" title="Restart (R)">
@@ -75,6 +76,27 @@
           <small>SUMMIT RUN &nbsp; / &nbsp; WILD ROLL</small>
           <h1></h1>
           <div id="results"></div>
+          <div id="prefs">
+            <label
+              >Graphics
+              <select id="quality">
+                <option value="auto">Auto</option>
+                <option value="0">Low</option>
+                <option value="1">Medium</option>
+                <option value="2">High</option>
+              </select></label
+            >
+            <label><input id="reduce" type="checkbox" /> Reduce motion</label>
+            <label
+              >FX
+              <input
+                id="volume"
+                type="range"
+                value="55"
+                aria-label="Effects volume"
+            /></label>
+            <label><input id="mute" type="checkbox" /> Mute</label>
+          </div>
           <button id="resume" class="cta">RESUME</button
           ><button id="again">Restart race</button
           ><button id="debug">Physics HUD · Off</button>
